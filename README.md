@@ -23,8 +23,8 @@ https://github.com/gniquil123/sqlpromptlite-dist/releases/latest/download/latest
 清单格式：
 
 ```json
-{ "version": "1.6.0.0", "publishedAt": "2026-12-19", "notes": "…",
-  "package": { "url": "https://…/SqlPromptLite.Ssms.vsix", "sha256": "…", "size": 225868 } }
+{ "version": "1.10.0.0", "publishedAt": "2026-12-23", "notes": "…",
+  "package": { "url": "https://…/SqlPromptLite.Ssms.vsix", "sha256": "…", "size": 2049705 } }
 ```
 
 ## 手动安装
@@ -43,4 +43,4 @@ https://github.com/gniquil123/sqlpromptlite-dist/releases/latest/download/latest
 
 ## 说明
 
-本仓库的产物按「现状」提供，仅供个人使用。
+本仓库只放产物，不放源码。产物按「现状」提供；仓库内容与产物采用 MITNC-1.0（MIT + NO CLAUDE）许可，见 [LICENSE](LICENSE)。
